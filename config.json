@@ -1,0 +1,11 @@
+{
+  "staffRoleId": "YOUR_STAFF_ROLE_ID",
+  "ticketCategoryId": "YOUR_TICKET_CATEGORY_ID",
+  "logChannelId": "YOUR_LOG_CHANNEL_ID",
+  "ticketTypes": [
+    { "label": "General Support", "value": "general", "description": "Get help with general issues" },
+    { "label": "Report User", "value": "report", "description": "Report a rule breaker" },
+    { "label": "Application", "value": "application", "description": "Apply for a position" },
+    { "label": "Other", "value": "other", "description": "Something else" }
+  ]
+}
